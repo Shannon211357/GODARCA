@@ -1,0 +1,117 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html lang="zh">
+<head>
+ <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+ <meta http-equiv="Content-style-Type" content="text/css">
+ <link rel="stylesheet" type="text/css" href="../css/style.css">
+ <script defer src="../js/script.js"></script>
+	
+<title>GODARCA</title>
+<base target="main"><!-- 指定所有連結皆顯示於主頁面內 -->
+</head>
+<body id="main_page">
+<h1>HOI｜魔術師</h1>
+<div class="text1">
+	<br>追加擲〈圖書館使用〉直到成功為止。成功後，自身SAN值減少［1d5］、MP減少［1］，並使指定敵方［1］體的裝甲在等同於減少SAN值數量的回合內完全無效化。
+	<br>若〈圖書館使用〉失敗，則依失敗次數追加減少SAN值。此時的SAN減少值不會影響效果回合數。
+	<br>此外，在此一次性喪失5點以上SAN值時，不會發生臨時瘋狂。
+	<br>
+</div>
+<h3>以下KP用項目</h3>
+<div class="text1">
+	<br><arcana>※例｜〈圖書館使用〉第3次成功，SAN值1d5減少值為3的情況</arcana>
+	<br>將1d5減少值的「3」加上〈圖書館使用〉失敗的「2」次，共減少「5」點SAN值。但敵人裝甲無視的回合數僅為1d5減少部分的「3」回合。
+	<br>
+	<br>
+	
+<h3>大成功／大失敗的處理</h3>
+	<br>
+	
+	<h2>〈原初之阿爾卡那〉</h2>
+	<arcana>〇大成功</arcana>
+	<br>【2～5】：
+	<br>〈圖書館使用〉自動成功。
+	<br>
+	<br>【1】  ：
+	<br>〈圖書館使用〉自動成功＋SAN減少值固定為［1］・效果回合數固定為［5］。（※1）
+	<br>
+	<br>
+	<div class="box2">
+	※1：僅限擲出「1」時的特殊處理。其餘情況皆固定為SAN減少值＝回合數。
+	</div>
+	
+	<br><arcana>〇大失敗</arcana>
+	<br>【96～99】：
+	<br>喪失［1d5］*［指定目標的裝甲］名隊員。（※2）
+	<br>
+	<br>【100】  ：
+	<br>喪失［5］*［指定目標的裝甲］名隊員。（※2）
+	<br>
+	<br>
+	<div class="box2">
+	※2：在［指定目標的裝甲］處填入【魔術師】宣告的敵方裝甲數值。
+	<br>  舉例來說，對「深潛者混血種鯊魚（裝甲4）」使用〈原初之阿爾卡那〉並擲出100大失敗時，以「5×4」計算為「20」，將喪失20名隊員。
+	</div>
+
+	<br>
+	<h2>〈圖書館使用〉※隊友已被賦予「高塔之壁」的情況</h2>
+	<arcana>〇大成功</arcana>
+	<br>【2～5】：
+	<br>回復隊友「高塔之壁」的耐久，數值等同於使敵方裝甲無效化的回合數。
+	<br>
+	<br>【1】  ：
+	<br>回復隊友「高塔之壁」的耐久，數值等同於使敵方裝甲無效化的回合數，並將「高塔之壁」的發動時間延長［1］回合。
+	<br>
+	<br><arcana>〇大失敗</arcana>
+	<br>【96～99】：
+	<br>自身SAN值減少［1d5］、MP減少［1］，並使隊友「高塔之壁」的耐久減少［1d10］。
+	<br>
+	<br>【100】  ：
+	<br>自身SAN值減少［1d5］、MP減少［1］，並使隊友「高塔之壁」的耐久減少［10］。
+
+	<br>
+	<br>
+	<h2>〈圖書館使用〉※隊友未被賦予「高塔之壁」的情況</h2>
+	<arcana>〇大成功</arcana>
+	<br>【2～5】：
+	<br>對包含自己在內的隨機［1］名隊友，在等同於使敵方裝甲無效化的回合數內，賦予［1d3］傷害減免（ダメージカット）。（※3）
+	<br>
+	<br>【1】  ：
+	<br>對包含自己在內的隨機［1d3］名隊友，在等同於使敵方裝甲無效化的回合數內，賦予［1d3］傷害減免（ダメージカット）。（※3）
+	<br>
+	<br>
+	<div class="box2">
+	※3：此傷害減免可與「盾牌」的傷害減免重複。
+	</div>
+	<br><arcana>〇大失敗</arcana>
+	<br>【96～99】：
+	<br>自身SAN值減少［1d5］、MP減少［1］，直到下次自身行動輪為止，隊友盾牌的傷害減免數值變為［1d5］。
+	<br>
+	<br>【100】  ：
+	<br>自身SAN值減少［1d5］、MP減少［1］，直到下次自身行動輪為止，隊友盾牌的傷害減免數值變為［1d3］。
+	<br>
+	<br>
+<!-- 複製框 -->
+<div class="copy-box" id="copy1" aria-label="複製用文字">
+  <div class="copy-controls">
+    <div class="copy-label">PL公開對象選擇用choice</div>
+    <div class="copy-actions">
+      <button class="copy-btn" data-target="copy1" aria-label="複製文字">copy</button>
+    </div>
+  </div>
+
+  <!-- 顯示區域：保留換行顯示 -->
+  <div class="copy-content" tabindex="0">※請使用您喜歡的款式。
+※〇處請填入「1」或「1d3」的結果。
+
+choice〇 {HO0} {HO1} {HO2} {HO3} {HO4} {HO5} {HO6} {HO7} {HO8} {HO9} {HO10} {HO11} {HO12} {HO13} {HO14} {HO15} {HO16} {HO17} {HO18} {HO19} {HO20} {HO21}
+choice〇 【愚者】 【魔術師】 【女教皇】 【女皇】 【皇帝】 【教皇】 【戀人】 【戰車】 【正義】 【隱士】 【命運之輪】 【力量】 【倒吊人】 【死神】 【節制】 【惡魔】 【高塔】 【星星】 【月亮】 【太陽】 【審判】 【世界】
+</div>
+
+  <!-- 複製成功提示（由JS短暫顯示） -->
+  <div class="copy-feedback" aria-hidden="true">copy completed</div>
+</div>
+	
+</div>
+</body>
+</html>

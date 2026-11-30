@@ -1,0 +1,120 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html lang="zh">
+<head>
+ <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+ <meta http-equiv="content-style-type" content="text/css">
+ <link rel="stylesheet" type="text/css" href="../css/style.css">
+ <script defer src="../js/script.js"></script>
+	
+<title>GODARCA</title>
+<base target="main"><!-- 指定所有連結皆顯示於主頁面內 -->
+</head>
+<body id="main_page">
+<h1>關於移動</h1>
+<div class="text1">
+	<br>戰鬥中可採取的行動如下：
+	<br>
+	<br><em>1．在規定格數內移動，並擲技能。
+	<br>2. 擲［DEX*5］，擴張移動距離。（失敗時僅能移動與「1」相同的範圍）
+	<br>3．不移動直接行動。</em>
+	<br>
+	<br>本項目將說明此「移動」相關規則。
+	<br>
+	<br>
+<h3>1．在規定格數內移動並擲技能</h3>
+	<br>
+	<img src="../img/bt01_move.png" width="70%" alt="移動範圍01">
+	<br>
+	<br>上方圖片顯示調查員可進行的移動範圍。調查員所在位置配置了維奧萊特的圖片。
+	<br>
+	<br>不擲［DEX*5］時，此粉紅色範圍為基本可移動位置；若持有天賦「全天指引」，可移動範圍將擴張1格至白色範圍。
+	<br>
+	<br>不擲［DEX*5］時，移動後可使用攻擊、回復、〈原初之阿爾卡那〉等技能。
+	<br>
+	<br>此外，敵人的移動範圍可能有所不同。
+	<br>此圖是以調查員移動1～2格為基礎，作為一切基準的移動範圍。
+	<br>
+	<br>
+<h3>2．擲［DEX*5］擴張移動距離</h3>
+	<br>
+	<img src="../img/bt02_move.png" width="70%" alt="移動範圍02">
+	<br>
+	<br>上方圖片顯示調查員在［DEX*5］成功時可進行的移動範圍。
+	<br>若天賦持有「全天指引」，會擴張1格（白框部分）。
+	<br>
+	<br>若［DEX*5］失敗，只能移動與「1」相同的範圍。
+	<br>（仍可照常獲得天賦「全天指引」擴張移動範圍的恩惠）
+	<br>
+	<br>若為大成功【02～05】，擴張與水藍色範圍相同的距離；
+	<br>若為大成功【01】，在【02～05】的範圍之外，再擴張與白色範圍相同的距離。
+	<br>
+	<br>此情況下，由於將行動輪消耗在移動加速上，無論［DEX*5］成敗皆無法使用其他技能。
+	<br>
+	<br>
+<h3>3．不移動直接行動</h3>
+	<br>也可以不移動、直接在原地擲技能。
+	<br>但不能進行「先行動再移動」或「移動1格&#10145;行動&#10145;移動1格」等動作。
+	<br>
+	<br>順序必定為「移動」&#10145;「行動」。
+	<br>
+</div>
+<h1>移動範圍彙整表</h1>
+	<div class="text1">
+	<table id="base">
+	<colgroup>
+	<col style="width:20%;">
+	<col style="width:80%;">
+	</colgroup>
+		<tr>
+			<th>移動擲骰
+			</th>
+			<th>可移動範圍 或處理結果
+			</th>
+		</tr>
+		<tr>
+			<td>不進行［DEX*5］
+			</td>
+			<td>0格（留在原地）
+			<br>或1～2格以內
+			<br><arcana>※可進行任意行動。</arcana>
+			</td>
+		</tr>
+		<tr>
+			<td>［DEX*5］成功
+			</td>
+			<td>3～4格以內
+			</td>
+		</tr>
+			<tr>
+			<td>［DEX*5］大成功
+			</td>
+			<td><em>【02～05】：</em>
+			<br>5～6格以內
+			<br>
+			<br><em>【01】  ：</em>
+			<br>7格以內
+			</td>
+		</tr>
+			<tr>
+			<td>［DEX*5］失敗
+			</td>
+			<td>0格（留在原地）
+			<br>或1～2格以內
+			</td>
+		</tr>
+			<tr>
+			<td>［DEX*5］大失敗
+			</td>
+			<td><em>【96～99】：</em>
+			<br>連同一般移動一起失敗。被絆住腳，無法從回合開始時所在位置移動。
+			<br>
+			<br><em>【100】  ：</em>
+			<br>除【96～99】的處理外，直到下次自身行動輪為止無法進行〈閃避〉。
+			<br>若發生於本回合則至本回合行動輪止，若發生於【命運之輪】回合則至【命運之輪】回合行動輪止。若下回合未發生【命運之輪】回合，則於本回合結束時解除。
+			</td>
+		</tr>
+	</table>
+		<br>
+</div>
+</body>
+</html>

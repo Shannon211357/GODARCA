@@ -1,0 +1,129 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html lang="zh">
+<head>
+ <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+ <meta http-equiv="content-style-type" content="text/css">
+ <link rel="stylesheet" type="text/css" href="../css/style.css">
+ <script defer src="../js/script.js"></script>
+
+<title>GODARCA</title>
+<base target="main"><!-- 指定所有連結皆顯示於主頁面內 -->
+</head>
+<body id="main_page">
+<h1>HOXIX｜太陽</h1>
+<div class="text1">
+	<br>選擇任意［1d20］名隊友，使被選中隊友全員的HP回復［1d8］。同一對象不可重複選擇。【太陽】本人可列入對象。
+	<br>若選擇人數的骰值在［9］以下，【太陽】追加擲〈醫學〉。
+	<br>若成功，對對象全員在［3］回合內追加賦予［1d3］持續回復效果。持續回復效果不重複，效果期間再次發動相同效果也不會延長效果回合。
+	<br>
+	<br>持續回復數值於每回合自身行動輪擲骰，賦予持續回復的當回合不會發生追加回復。
+	<br>
+</div>
+<h3>以下KP用項目</h3>
+<div class="text1">
+
+<h3>關於【命運之輪】的重骰</h3>
+	<br>選擇包含自己在內的任意［1d20］名隊友，使被選中隊友全員的HP回復［1d8］。
+	<br>人數選擇骰在［9］以下時，不會發生〈醫學〉擲骰。
+	<br>
+	<br>若重骰失敗，全體持續回復效果當下失效。
+	<br>
+	<br>
+	
+<h3>大成功／大失敗的處理</h3>
+	<br>【太陽】的〈原初之阿爾卡那〉無論1d20數值偏高或偏低都有不同的好處。
+	<br>因此未將大成功的益處設為人數最大值，而是先照常擲出［1d20］後，依其結果僅針對〈原初之阿爾卡那〉的大成功處理區分內容。
+	<br>
+	<br>大失敗的處理為共通。
+	<br>
+	<br>
+	<h2>〈原初之阿爾卡那〉</h2>
+	<arcana>〇大成功
+	<br>※1d20數值在10人以上的情況</arcana>
+	<br>【2～5】：
+	<br>回復值變為［1d8＋1］。
+	<br>
+	<br>【1】  ：
+	<br>回復值變為［1d8＋1］＋MP減少固定為［1］。
+	<br>
+	<br><arcana>※1d20數值在9人以下的情況</arcana>
+	<br>【2～5】：
+	<br>〈醫學〉自動成功。
+	<br>
+	<br>【1】  ：
+	<br>〈醫學〉自動成功＋MP減少固定為［1］。
+	<br>
+	<br><arcana>〇大失敗</arcana>
+	<br>【96～99】：
+	<br>喪失［1d20］*［1d8］名隊員。
+	<br>
+	<br>【100】  ：
+	<br>喪失［20］*［1d8］名隊員。
+	<br>
+	<br>
+	<h2>〈醫學〉</h2>
+	<arcana>〇大成功</arcana>
+	<br>【2～5】：
+	<br>使持續回復對象的HP立即回復［1］。
+	<br>
+	<br>【1】  ：
+	<br>使持續回復對象的HP立即回復［1d3］。
+	<br>
+	<br><arcana>〇大失敗</arcana>
+	<br>【96～99】：
+	<br>對［1d10］名隨機隊友造成［1］裝甲貫通傷害。（※1）
+	<br>
+	<br>【100】  ：
+	<br>對［10］名隨機隊友造成［1d3］裝甲貫通傷害。（※1）
+	<br>
+	<br>
+	<div class="box2">
+	※1：裝備盾牌的隊友會承受傷害，擁有「高塔之壁」的PC則以減少「高塔之壁」耐久來應對。此傷害對象不重複。
+	</div>
+	<br>
+<!-- 複製框 -->
+<div class="copy-box" id="copy1" aria-label="複製用文字">
+  <div class="copy-controls">
+    <div class="copy-label">PL公開對象選擇用choice（【96～99】用）</div>
+    <div class="copy-actions">
+      <button class="copy-btn" data-target="copy1" aria-label="複製文字">copy</button>
+    </div>
+  </div>
+
+  <!-- 顯示區域：保留換行顯示 -->
+  <div class="copy-content" tabindex="0">※請使用您喜歡的款式。
+	  
+choice〇 {HO0} {HO1} {HO2} {HO3} {HO4} {HO5} {HO6} {HO7} {HO8} {HO9} {HO10} {HO11} {HO12} {HO13} {HO14} {HO15} {HO16} {HO17} {HO18} {HO20} {HO21}
+choice〇 【愚者】 【魔術師】 【女教皇】 【女皇】 【皇帝】 【教皇】 【戀人】 【戰車】 【正義】 【隱士】 【命運之輪】 【力量】 【倒吊人】 【死神】 【節制】 【惡魔】 【高塔】 【星星】 【月亮】 【審判】 【世界】
+
+〇處請填入1d10的結果。
+</div>
+
+  <!-- 複製成功提示（由JS短暫顯示） -->
+  <div class="copy-feedback" aria-hidden="true">copy completed</div>
+
+</div>
+<!-- 複製框 -->
+<div class="copy-box" id="copy2" aria-label="複製用文字">
+  <div class="copy-controls">
+    <div class="copy-label">PL公開對象選擇用choice（【100】用）</div>
+    <div class="copy-actions">
+      <button class="copy-btn" data-target="copy2" aria-label="複製文字">copy</button>
+    </div>
+  </div>
+
+  <!-- 顯示區域：保留換行顯示 -->
+  <div class="copy-content" tabindex="0">※請使用您喜歡的款式。
+	  
+choice10 {HO0} {HO1} {HO2} {HO3} {HO4} {HO5} {HO6} {HO7} {HO8} {HO9} {HO10} {HO11} {HO12} {HO13} {HO14} {HO15} {HO16} {HO17} {HO18} {HO20} {HO21}
+choice10 【愚者】 【魔術師】 【女教皇】 【女皇】 【皇帝】 【教皇】 【戀人】 【戰車】 【正義】 【隱士】 【命運之輪】 【力量】 【倒吊人】 【死神】 【節制】 【惡魔】 【高塔】 【星星】 【月亮】 【審判】 【世界】
+</div>
+
+  <!-- 複製成功提示（由JS短暫顯示） -->
+  <div class="copy-feedback" aria-hidden="true">copy completed</div>
+</div>
+	
+	
+</div>
+</body>
+</html>
